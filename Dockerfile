@@ -1,4 +1,4 @@
-FROM oven/bun:1.4.4 AS base
+FROM oven/bun:1.4.5 AS base
 # Keep Debian security fixes when rebuilding the pinned Bun image.
 RUN sed -i 's|http://deb.debian.org/|https://deb.debian.org/|g' /etc/apt/sources.list.d/debian.sources \
  && apt-get update \
